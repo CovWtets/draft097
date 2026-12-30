@@ -1,0 +1,25 @@
+Bildnachweis – Demo „Company“ Epoxy-Böden (Stand 30.12.2026)
+Fotos von Unsplash, „Free to use under the Unsplash License“: kostenlos, auch kommerziell, ohne Namensnennung. Das heißt nicht „ohne Urheberrecht“.
+[x] = Lizenz am 30.12.2026 auf der Fotoseite geprüft.
+KEIN Foto zeigt Arbeiten des Kunden. Vor dem Livegang durch eigene Projektfotos ersetzen.
+Quelle jeweils https://images.unsplash.com/photo-<ID>
+
+hero, hero-m   1766801075605-8c036a5c4ec3  [x] Dani (Flake-Boden, Ausschnitt ohne Markenlogos)
+about          1768270181430-3e3672a32283  [x] Andy Wang (Marmorboden, kein Epoxy)
+f-metallic     1608501821300-4f99e58bba77  [x] Pawel Czerwinski (Fluid Art, kein Boden, gedreht)
+f-marble       1615749281200-59f7f151eab6  [x] Pawel Czerwinski (Fluid Art, kein Boden)
+f-flake        1763965780173-a94955ed16c7  [x] Alex He (Terrazzo-Muster, kein Epoxy)
+w-garage       1766801075605-8c036a5c4ec3  [x] Dani (gleicher Flake-Boden wie hero, Auto-Emblem retuschiert)
+w-home         1776362355123-ca966d36e29c  [x] Aalo Lens
+w-commercial   1758193783649-13371d7fb8dd  [x] Aalo Lens
+g1             1668934835516-1f765045c59f  [x] Lukmanul HM
+g2             1772209415876-76ea6cbc2f0c  [x] Craftsman Concrete Floors (Arbeiter sichtbar, Arbeit einer anderen Epoxy-Firma)
+g3             1771531072574-af6ed6b954c0  [x] Craftsman Concrete Floors (andere Epoxy-Firma)
+g4             1731481562702-0e94ce06ebb3  [x] Ralphie Beluga (Epoxy-Boden)
+g5             1589109807644-924edf14ee09  [x] Ricardo Gomez Angel
+g6             1772300704502-410f0fbd43bb  [x] Craftsman Concrete Floors (andere Epoxy-Firma)
+g7, wissen     1766801075605-8c036a5c4ec3  [x] Dani (gleicher Flake-Boden wie hero)
+g8             1772306814076-ff65f53ac438  [x] Craftsman Concrete Floors (andere Epoxy-Firma)
+
+video/resin.mp4, resin.jpg   mixkit.co/free-stock-video/…-44818/ (Mixkit Stock Video Free License, geprüft 30.12.2026)
+Schrift: Inter (SIL OFL), lokal eingebunden.
